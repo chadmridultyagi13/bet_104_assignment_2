@@ -1,0 +1,5 @@
+.snakemake/
+.venv/
+__pycache__/
+*.py[cod]
+intermediate/*.tsv
