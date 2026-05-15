@@ -77,14 +77,6 @@ snakemake -n
 
 Workflow parameters are stored inside `config.yaml`.
 
-Example configuration:
-
-```yaml
-n: 2000
-k_values: [5, 10, 25, 50, 100, 200, 1000, 2000]
-n_repeats: 10
-```
-
 | Parameter | Description |
 |---|---|
 | `n` | Upper bound of the random sampling range |
